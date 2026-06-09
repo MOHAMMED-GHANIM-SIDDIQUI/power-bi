@@ -8,7 +8,7 @@ This repository contains a Power BI dashboard file for Amazon-style sales/busine
 ## Artifact
 
 ```text
-amazon-dashboard.pbix
+reports/amazon-dashboard.pbix
 ```
 
 ## Purpose
@@ -17,7 +17,7 @@ The project demonstrates Power BI dashboard-building practice: importing data, s
 
 ## Suggested Review Flow
 
-1. Open `amazon-dashboard.pbix` in Power BI Desktop.
+1. Open `reports/amazon-dashboard.pbix` in Power BI Desktop.
 2. Review the data model and relationships.
 3. Inspect calculated columns/measures.
 4. Open each report page and validate the visual story.
@@ -36,17 +36,21 @@ flowchart LR
 
 ## Current Limitations
 
-- The repository currently contains only the `.pbix` artifact.
+- The repository currently contains the `.pbix` artifact and documentation scaffolding.
 - GitHub cannot preview Power BI files directly.
-- Screenshots, data dictionary, and KPI definitions should be added for recruiter and stakeholder review.
+- Screenshots and exported PDFs should be added for recruiter and stakeholder review.
 
 ## Recommended Improvements
 
 - Add `/screenshots` with dashboard page previews.
-- Add a data dictionary and metric definitions.
 - Add a short executive summary of insights.
 - Export a PDF version for easy viewing.
 - Document data source and refresh assumptions.
+
+## Documentation
+
+- `docs/kpi-definitions.md` outlines the business metrics that should be reviewed inside the Power BI file.
+- `docs/dashboard-review-checklist.md` gives a repeatable QA pass for visuals, filters, and data model review.
 
 ## Roadmap
 
